@@ -178,7 +178,10 @@ fn read_zip_archive(path: &Path) -> Result<Vec<BundleEntry>, L0Error> {
             .map_err(|e| L0Error::Zip(e.to_string()))?;
 
         if file.is_file() {
-            let relative_path = validate_archive_path(file.name())?;
+            let relative_path = {
+                let name = file.name().map_err(|e| L0Error::Zip(e.to_string()))?;
+                validate_archive_path(name.as_ref())?
+            };
 
             let mut content = Vec::new();
             let mut handle = std::io::Read::take(&mut file, (MAX_ARCHIVE_FILE_BYTES + 1) as u64);

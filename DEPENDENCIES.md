@@ -23,7 +23,7 @@ These crates form the core static analysis engine and CLI, linked into the prima
 | `hex` | `0.4.3` | Hexadecimal payload decoding and digest formatting. |
 | `sha2` | `0.11.0` | Canonical cryptographic SHA-256 digesting of files and skill bundles. |
 | `rayon` | `1.12.0` | Work-stealing parallel multi-threaded file and bundle traversal. |
-| `zip` | `8.6.0` | Native intake and in-memory extraction of `.zip` skill archives. |
+| `zip` | `9.3.0` | Native intake and in-memory extraction of `.zip` skill archives. |
 | `tar` | `0.4.46` | Native intake of `.tar` skill bundles. |
 | `flate2` | `1.1.10`| Gzip decompression for `.tar.gz` and `.tgz` archives. |
 | `walkdir` | `2.5.0` | Recursive directory traversal with cycle detection. |
